@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- Added for Winter Road & Sidewalk Risk Project ---
+.ipynb_checkpoints/
+sample_data/
+
+# Keep large datasets and model weights on Google Drive, not in Git
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.avi
