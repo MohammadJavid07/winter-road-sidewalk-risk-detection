@@ -1,0 +1,32 @@
+{
+  "samples": [
+    {
+      "test_index": 0,
+      "true_class": 0,
+      "pred_class": 0,
+      "confidence": 1.0,
+      "overlay_file": "gradcam_class_0.png"
+    },
+    {
+      "test_index": 30,
+      "true_class": 1,
+      "pred_class": 1,
+      "confidence": 0.9997,
+      "overlay_file": "gradcam_class_1.png"
+    },
+    {
+      "test_index": 45,
+      "true_class": 2,
+      "pred_class": 2,
+      "confidence": 1.0,
+      "overlay_file": "gradcam_class_2.png"
+    },
+    {
+      "test_index": 65,
+      "true_class": 3,
+      "pred_class": 3,
+      "confidence": 0.9996,
+      "overlay_file": "gradcam_class_3.png"
+    }
+  ]
+}
